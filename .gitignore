@@ -1,0 +1,21 @@
+# окружение
+.venv/
+__pycache__/
+*.pyc
+
+# скачиваемые/пересобираемые кеши (не нужны в репозитории кода)
+sae_cache/
+wikitext2_cache/
+repo_src/
+
+# чекпойнты денойзеров — выложены на HuggingFace (electrostatickid/gpt2-steering-denoiser),
+# в git-репозиторий кода не кладём (56MB каждый)
+denoiser.pt
+denoiser_L8.pt
+
+# логи прогонов — voluminous stdout, не нужны для воспроизводимости (все числа в eval_results.csv)
+*.log
+
+# личные рабочие заметки, не часть решения
+confusions.md
+report_details.txt
